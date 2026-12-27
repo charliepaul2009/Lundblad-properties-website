@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Join the Waitlist — Lundblad Properties</title>
+<meta name="description" content="Parkland and 941 are leased through May 2028. Join the Lundblad Properties waitlist and see rental criteria & pet policy.">
+<link rel="icon" href="assets/vermilion-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261225e">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="/">Lundblad Properties</a>
+  <nav>
+    <a href="/">Home</a>
+    <a href="/parkland">102 Parkland</a>
+    <a href="/941">941 88th Ave</a>
+    <a href="/vermilion-waves">Vermilion Waves</a>
+    <a href="/waitlist" class="active" aria-current="page">Waitlist & Contact</a>
+    <a class="nav-cta" href="/waitlist">Join waitlist</a>
+  </nav>
+</header>
+<main><section class="section" id="criteria">
+  <h2>Rental criteria &amp; pet policy</h2>
+  <p class="section-lede">The same criteria for every applicant, shared up front — no surprises.</p>
+  <div class="cards">
+    <article><h3>Application</h3><p>Every adult occupant (18+) applies separately through Avail, including the full screening bundle (credit, criminal, and eviction), $55 per applicant paid by the applicant.</p></article>
+    <article><h3>Income / cosigner</h3><p>Combined gross household income of at least 3× monthly rent — or, for student groups, a parent/legal-guardian cosigner for each student meeting the same bar. Cosigners complete the application and screening too.</p></article>
+    <article><h3>History</h3><p>No prior evictions or unpaid landlord judgments. No violent felonies or sex offenses on record.</p></article>
+    <article><h3>Occupancy &amp; terms</h3><p>Up to 5 occupants, max 2 per bedroom. Security deposit of one month's rent due at signing; first month's rent due before keys change hands.</p></article>
+    <article><h3>Pets</h3><p>Approved dogs and cats only, spayed/neutered, max 2 animals, none under 6 months old. $200 non-refundable fee plus $50/month per animal.</p></article>
+    <article><h3>Equal housing</h3><p>We comply with the Fair Housing Act and Minnesota law. We do not discriminate on the basis of race, color, religion, sex, national origin, disability, familial status, or any other protected class.</p></article>
+  </div>
+</section>
+<section class="section" id="waitlist">
+  <h2>Join the waitlist</h2>
+  <p class="section-lede">Parkland and 941 are leased through May 2028. Leave your info and we'll reach out when a home opens up.</p>
+  <form id="waitlistForm" novalidate>
+    <label>Your name <input name="name" required autocomplete="name"></label>
+    <label>Email <input name="email" type="email" required autocomplete="email"></label>
+    <label>Phone (optional) <input name="phone" type="tel" autocomplete="tel"></label>
+    <label>Home you're interested in
+      <select name="property" id="waitlistProperty">
+        <option>102 Parkland Ave</option>
+        <option>941 88th Ave West</option>
+        <option>Either Duluth home</option>
+      </select>
+    </label>
+    <label>Anything we should know? <textarea name="notes" rows="3" placeholder="Move-in timing, occupants, pets…"></textarea></label>
+    <p class="error" id="waitlistError" role="alert"></p>
+    <button class="btn primary big" type="submit">Join the waitlist</button>
+    <p class="fine">Prefer email? Write us at <a href="mailto:LundbladProperties@gmail.com">LundbladProperties@gmail.com</a>.</p>
+  </form>
+  <div class="confirmation" id="waitlistDone" hidden>
+    <h3>You're on the list ✅</h3>
+    <p id="waitlistDoneText">Thanks — we'll be in touch when a home opens up.</p>
+  </div>
+</section>
+<section class="section alt" id="contact">
+  <h2>Contact</h2>
+  <p class="section-lede">
+    Charlie Lundblad · <a href="tel:+12187807402">(218) 780-7402</a><br>
+    Wit Lundblad · <a href="tel:+12184911246">(218) 491-1246</a><br>
+    <a href="mailto:LundbladProperties@gmail.com">LundbladProperties@gmail.com</a>
+  </p>
+</section></main>
+<footer>
+  <p><strong>Lundblad Properties</strong> · Duluth, MN &amp; Lake Vermilion</p>
+  <p>Charlie Lundblad · <a href="tel:+12187807402">(218) 780-7402</a> · Wit Lundblad · <a href="tel:+12184911246">(218) 491-1246</a></p>
+  <p><a href="mailto:LundbladProperties@gmail.com">LundbladProperties@gmail.com</a> · <a href="https://vermilion-waves.com">vermilion-waves.com</a></p>
+  <p class="fine">Equal Housing Opportunity. Criteria applied identically to every applicant.</p>
+</footer>
+<dialog id="lightbox"><img alt=""><button class="btn primary" id="lightboxClose">Close</button></dialog>
+<script src="app.js?v=20261225e"></script>
+</body>
+</html>
